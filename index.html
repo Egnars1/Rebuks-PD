@@ -108,3 +108,117 @@
 
 </body>
 </html>
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background: #eee;
+    color: #444;
+}
+
+.wrap {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+}
+
+section, main {
+    padding: 20px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Hero */
+.hero {
+    background: #ccc;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.btn {
+    background: #7a829a;
+    color: #fff;
+    padding: 10px 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* Sections */
+h2 {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+    font-size: 1rem;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+/* Cards */
+.card {
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border: 1px solid #bbb;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+
+.old {
+    text-decoration: line-through;
+    color: #999;
+    font-weight: normal;
+}
+
+
+.contact {
+    line-height: 1.6;
+}
+
+
+footer {
+    background: #e0e0e0;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 500px) {
+    footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
